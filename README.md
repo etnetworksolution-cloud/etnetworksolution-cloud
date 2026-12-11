@@ -1,52 +1,72 @@
 <div align="center">
 
-<!-- Header Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Thor+(Tharakeesh)+%F0%9F%91%8B;Developer+%26+Tester+%7C+Self-Hosting+Enthusiast;Building+ET+Network+Solution+(ETNS)" alt="Typing SVG" />
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A8A&height=200&section=header&text=Tharakeesh%20(Thor)&fontSize=42&fontColor=38BDF8&fontAlignY=38&desc=Developer%20%E2%80%A2%20Tester%20%E2%80%A2%20Self-Hosted%20Infrastructure&descAlignY=62&descSize=16" width="100%" />
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-etnetworksolution--cloud-181717?style=for-the-badge&logo=github)](https://github.com/etnetworksolution-cloud)
-[![Docker](https://img.shields.io/badge/Docker-Self--Hosted-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Linux](https://img.shields.io/badge/Linux-Homeserver-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
+<!-- Badges -->
+<p>
+  <img src="https://komarev.com/ghpvc/?username=etnetworksolution-cloud&color=0e75b6&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="https://github.com/etnetworksolution-cloud">
+    <img src="https://img.shields.io/github/followers/etnetworksolution-cloud?label=Followers&style=flat-square&color=1e3a8a" alt="Followers" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-### 🚀 About Me
-- 👨‍💻 **Developer & Tester** exploring full-stack web apps, Dockerized deployments, and automated testing.
-- 🏠 Running a **24/7 Home Server Lab** with Docker, PostgreSQL, AdGuard Home, Jellyfin, Uptime Kuma, and Cloudflare Tunnels.
-- 🛠️ Currently building **[ET-Network-Solution-Application](https://github.com/etnetworksolution-cloud/ET-Network-Solution-Application)** — a modern PWA-enabled management tool.
+### About
+
+I'm **Tharakeesh (Thor)**, a **Developer & Tester** focused on building reliable, self-hosted full-stack web applications, containerized infrastructure, and automated deployment pipelines.
+
+- **Current Focus:** Developing & testing **[ET-Network-Solution-Application](https://github.com/etnetworksolution-cloud/ET-Network-Solution-Application)** (ETNS Management Tool)
+- **Infrastructure:** Managing a 24/7 Linux Home Server lab running Docker, PostgreSQL, Nginx, AdGuard Home, and Cloudflare Tunnels
+- **Engineering Practices:** Git branching workflows, Alembic database migrations, and CI/CD with GitHub Actions
 
 ---
 
-### 🧰 Tech Stack & Infrastructure
+### Tech Stack & Infrastructure
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b>Backend & Database</b><br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
+    </td>
+    <td align="center" width="33%">
+      <b>Frontend & PWA</b><br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+    </td>
+    <td align="center" width="33%">
+      <b>DevOps & Self-Hosting</b><br/><br/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📌 Featured Project
+### Featured Project
 
-| Project | Description | Stack |
+| Repository | Description | Architecture |
 | :--- | :--- | :--- |
-| **[ET-Network-Solution-Application](https://github.com/etnetworksolution-cloud/ET-Network-Solution-Application)** | ETNS Management Tool (PWA, Multi-worker, Dockerized) | Python, PostgreSQL, Docker, PWA |
+| **[ET-Network-Solution-Application](https://github.com/etnetworksolution-cloud/ET-Network-Solution-Application)** | Full-stack CRM & Operations Management Tool (PWA-enabled) | Python • PostgreSQL • Docker • GitHub Actions |
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=etnetworksolution-cloud&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=etnetworksolution-cloud&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=etnetworksolution-cloud&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=etnetworksolution-cloud&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:0F172A&height=100&section=footer" width="100%" />
 </div>
