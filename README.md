@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A8A&height=200&section=header&text=Tharakeesh%20(Thor)&fontSize=42&fontColor=38BDF8&fontAlignY=38&desc=Developer%20%E2%80%A2%20Tester%20%E2%80%A2%20Self-Hosted%20Infrastructure&descAlignY=62&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A8A&height=200&section=header&text=Ebenezer_Tharaeesh&fontSize=42&fontColor=38BDF8&fontAlignY=38&desc=Developer%20%E2%80%A2%20Tester%20%E2%80%A2%20Self-Hosted%20Infrastructure&descAlignY=62&descSize=16" width="100%" />
 
 <!-- Badges -->
 <p>
